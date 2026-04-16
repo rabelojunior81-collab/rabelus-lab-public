@@ -214,8 +214,9 @@
       overflow: hidden; background: var(--glass-bg);
     }
     .hero-image-inner img {
-      width: 100%; height: 100%; object-fit: cover; object-position: center top;
+      width: 100%; height: 100%; object-fit: contain; object-position: center center;
       filter: contrast(1.05) saturate(0.9); transition: transform 0.5s ease;
+      background: var(--bg-base);
     }
     .hero-image-inner:hover img { transform: scale(1.03); }
     .hero-float-badge {
@@ -452,7 +453,7 @@
     .vertical-featured.reverse { direction: rtl; }
     .vertical-featured.reverse > * { direction: ltr; }
     .vf-image { overflow: hidden; }
-    .vf-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; min-height: 400px; }
+    .vf-image img { width: 100%; height: auto; object-fit: contain; display: block; transition: transform 0.5s; background: var(--bg-base); }
     .vertical-featured:hover .vf-image img { transform: scale(1.04); }
     .vf-content { padding: 40px; display: flex; flex-direction: column; justify-content: center; background: var(--glass-bg); }
     .vf-tag {
@@ -476,7 +477,7 @@
     .shots-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
     .shot-item { overflow: hidden; border: 1px solid var(--glass-border); transition: all 0.3s; }
     .shot-item:hover { border-color: var(--olive-500); transform: translateY(-4px); }
-    .shot-item img { width: 100%; height: 200px; object-fit: cover; display: block; transition: transform 0.5s; }
+    .shot-item img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; display: block; transition: transform 0.5s; background: var(--bg-base); }
     .shot-item:hover img { transform: scale(1.06); }
     .shot-caption { padding: 10px 12px; background: var(--glass-bg); }
     .shot-caption-text { font-size: 0.72rem; font-family: 'JetBrains Mono', monospace; color: var(--olive-500); letter-spacing: 0.5px; }
@@ -1287,8 +1288,8 @@
       <p class="section-subtitle">Visão arquitetural e as principais verticais de negócio do ecossistema, onde a inteligência artificial é o tecido conectivo de todas as criações.</p>
     </div>
     <div class="infographic-frame">
-      <!-- didata_infographic_v1.webp = o infográfico do ecossistema completo (NotebookLM) -->
-      <img src="assets/didata/didata_infographic_v1.webp" alt="Rabelus Lab — Mapa Visual Completo do Ecossistema AI-First" />
+      <!-- ecosystem_visual_map.png = mapa visual oficial do ecossistema Rabelus Lab (NotebookLM) -->
+      <img src="assets/brand/ecosystem_visual_map.png" alt="Rabelus Lab: O Ecossistema de Inovação AI-First — Verticais de Mercado, Núcleo de Engenharia, Argenta Framework e 66 Projetos em 16 Famílias" style="max-width:600px; width:100%; height:auto; display:block; margin:0 auto;" />
     </div>
   </div>
 </div>
